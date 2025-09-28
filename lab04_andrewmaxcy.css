@@ -1,0 +1,37 @@
+/* Stylesheet: lab04_andrewmaxcy.css */
+
+/* General Styles */
+body {
+  background-color: #5A5A5A;
+}
+
+/* Image Styles (Applies to all <img> elements) */
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Specific Image Class (Redundant but kept) */
+.responsive-image {
+  width: 100%;
+  height: auto;
+}
+
+/* New class to replace the inline style text-align: center; on the <h1> and the main <p> */
+.center-text {
+  text-align: center;
+}
+
+/* New class to apply the specific font to the main descriptive paragraph */
+.main-paragraph {
+  font-family: Helvetica;
+}
+
+/* Fixed and Corrected styles for the thunderstorm paragraph */
+.embrace-the-void p {
+  color: #9966CC;
+  font-size: 20px;
+  line-height: 2;
+  text-align: right;
+}
